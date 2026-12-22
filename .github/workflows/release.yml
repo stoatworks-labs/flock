@@ -142,6 +142,11 @@ jobs:
           fi
           cd ..
           mv dist/*.deb dist/*.rpm . 2>/dev/null || true
+          # The desktop app's .deb has the same name on amd64, and a release holds
+          # one file per name: the publish step refuses two.
+          for deb in flock_*_amd64.deb; do
+            if [ -f "$deb" ]; then mv "$deb" "flock-cli_${deb#flock_}"; fi
+          done
 
       - name: Installers (macOS)
         if: runner.os == 'macOS'
