@@ -21,18 +21,18 @@ The [project page](https://stoatworks-labs.com/software/flock/) has the download
 
 ## Download
 
-**[v0.2.8](https://github.com/stoatworks-labs/flock/releases/tag/v0.2.8)** — prebuilt for macOS, Windows and Linux. Pick your platform:
+**[v0.2.10](https://github.com/stoatworks-labs/flock/releases/tag/v0.2.10)** — prebuilt for macOS, Windows and Linux. Pick your platform:
 
 <details>
 <summary><b>macOS</b> — Universal (Apple Silicon + Intel)</summary>
 
 | Build | Download | Size |
 | --- | --- | --- |
-| Universal (Apple Silicon + Intel) · .dmg disk image (CLI) | [`flock-0.2.8-macos-universal-cli.dmg`](https://github.com/stoatworks-labs/flock/releases/download/v0.2.8/flock-0.2.8-macos-universal-cli.dmg) | 8.5 MB |
-| .dmg disk image (app) | [`flock-0.2.8-macos-app.dmg`](https://github.com/stoatworks-labs/flock/releases/download/v0.2.8/flock-0.2.8-macos-app.dmg) | 16 MB |
-| Universal (Apple Silicon + Intel) · .pkg installer (CLI) | [`flock-0.2.8-macos-universal-cli.pkg`](https://github.com/stoatworks-labs/flock/releases/download/v0.2.8/flock-0.2.8-macos-universal-cli.pkg) | 7.8 MB |
-| .pkg installer (app) | [`flock-0.2.8-macos-app.pkg`](https://github.com/stoatworks-labs/flock/releases/download/v0.2.8/flock-0.2.8-macos-app.pkg) | 16 MB |
-| Universal (Apple Silicon + Intel) · .tar.gz archive | [`flock-macos-universal.tar.gz`](https://github.com/stoatworks-labs/flock/releases/latest/download/flock-macos-universal.tar.gz) | 7.7 MB |
+| Universal (Apple Silicon + Intel) · .dmg disk image (CLI) | [`flock-0.2.10-macos-universal-cli.dmg`](https://github.com/stoatworks-labs/flock/releases/download/v0.2.10/flock-0.2.10-macos-universal-cli.dmg) | 8.5 MB |
+| .dmg disk image (app) | [`flock-0.2.10-macos-app.dmg`](https://github.com/stoatworks-labs/flock/releases/download/v0.2.10/flock-0.2.10-macos-app.dmg) | 16 MB |
+| Universal (Apple Silicon + Intel) · .pkg installer (CLI) | [`flock-0.2.10-macos-universal-cli.pkg`](https://github.com/stoatworks-labs/flock/releases/download/v0.2.10/flock-0.2.10-macos-universal-cli.pkg) | 7.8 MB |
+| .pkg installer (app) | [`flock-0.2.10-macos-app.pkg`](https://github.com/stoatworks-labs/flock/releases/download/v0.2.10/flock-0.2.10-macos-app.pkg) | 16 MB |
+| Universal (Apple Silicon + Intel) · .tar.gz archive | [`flock-macos-universal.tar.gz`](https://github.com/stoatworks-labs/flock/releases/latest/download/flock-macos-universal.tar.gz) | 7.8 MB |
 
 </details>
 
@@ -41,12 +41,12 @@ The [project page](https://stoatworks-labs.com/software/flock/) has the download
 
 | Build | Download | Size |
 | --- | --- | --- |
-| x64 · .exe installer | [`flock-0.2.8-windows-x86_64-setup.exe`](https://github.com/stoatworks-labs/flock/releases/download/v0.2.8/flock-0.2.8-windows-x86_64-setup.exe) | 2.7 MB |
-| x64 · .exe installer | [`flock_0.2.8_x64-setup.exe`](https://github.com/stoatworks-labs/flock/releases/download/v0.2.8/flock_0.2.8_x64-setup.exe) | 4.9 MB |
-| ARM64 · .exe installer | [`flock-0.2.8-windows-aarch64-setup.exe`](https://github.com/stoatworks-labs/flock/releases/download/v0.2.8/flock-0.2.8-windows-aarch64-setup.exe) | 2.5 MB |
-| x64 · .msi installer | [`flock_0.2.8_x64_en-US.msi`](https://github.com/stoatworks-labs/flock/releases/download/v0.2.8/flock_0.2.8_x64_en-US.msi) | 7.5 MB |
+| x64 · .exe installer | [`flock-0.2.10-windows-x86_64-setup.exe`](https://github.com/stoatworks-labs/flock/releases/download/v0.2.10/flock-0.2.10-windows-x86_64-setup.exe) | 2.7 MB |
+| x64 · .exe installer | [`flock_0.2.10_x64-setup.exe`](https://github.com/stoatworks-labs/flock/releases/download/v0.2.10/flock_0.2.10_x64-setup.exe) | 5.0 MB |
+| ARM64 · .exe installer | [`flock-0.2.10-windows-aarch64-setup.exe`](https://github.com/stoatworks-labs/flock/releases/download/v0.2.10/flock-0.2.10-windows-aarch64-setup.exe) | 2.5 MB |
+| x64 · .msi installer | [`flock_0.2.10_x64_en-US.msi`](https://github.com/stoatworks-labs/flock/releases/download/v0.2.10/flock_0.2.10_x64_en-US.msi) | 7.7 MB |
 | x64 · .zip archive | [`flock-windows-x86_64.zip`](https://github.com/stoatworks-labs/flock/releases/latest/download/flock-windows-x86_64.zip) | 3.4 MB |
-| ARM64 · .zip archive | [`flock-windows-aarch64.zip`](https://github.com/stoatworks-labs/flock/releases/latest/download/flock-windows-aarch64.zip) | 3.2 MB |
+| ARM64 · .zip archive | [`flock-windows-aarch64.zip`](https://github.com/stoatworks-labs/flock/releases/latest/download/flock-windows-aarch64.zip) | 3.3 MB |
 
 </details>
 
@@ -55,11 +55,12 @@ The [project page](https://stoatworks-labs.com/software/flock/) has the download
 
 | Build | Download | Size |
 | --- | --- | --- |
-| x64 · .deb package (Debian/Ubuntu) | [`flock_0.2.8_amd64.deb`](https://github.com/stoatworks-labs/flock/releases/download/v0.2.8/flock_0.2.8_amd64.deb) | 9.5 MB |
-| ARM64 · .deb package (Debian/Ubuntu) | [`flock_0.2.8_arm64.deb`](https://github.com/stoatworks-labs/flock/releases/download/v0.2.8/flock_0.2.8_arm64.deb) | 4.4 MB |
-| x64 · .rpm package (Fedora/RHEL) | [`flock-0.2.8-1.x86_64.rpm`](https://github.com/stoatworks-labs/flock/releases/download/v0.2.8/flock-0.2.8-1.x86_64.rpm) | 4.4 MB |
-| ARM64 · .rpm package (Fedora/RHEL) | [`flock-0.2.8-1.aarch64.rpm`](https://github.com/stoatworks-labs/flock/releases/download/v0.2.8/flock-0.2.8-1.aarch64.rpm) | 4.5 MB |
-| x64 · AppImage | [`flock_0.2.8_amd64.AppImage`](https://github.com/stoatworks-labs/flock/releases/download/v0.2.8/flock_0.2.8_amd64.AppImage) | 87 MB |
+| x64 · .deb package (Debian/Ubuntu) | [`flock_0.2.10_amd64.deb`](https://github.com/stoatworks-labs/flock/releases/download/v0.2.10/flock_0.2.10_amd64.deb) | 9.7 MB |
+| x64 · .deb package (Debian/Ubuntu) (CLI) | [`flock-cli_0.2.10_amd64.deb`](https://github.com/stoatworks-labs/flock/releases/download/v0.2.10/flock-cli_0.2.10_amd64.deb) | 4.3 MB |
+| ARM64 · .deb package (Debian/Ubuntu) | [`flock_0.2.10_arm64.deb`](https://github.com/stoatworks-labs/flock/releases/download/v0.2.10/flock_0.2.10_arm64.deb) | 4.4 MB |
+| x64 · .rpm package (Fedora/RHEL) | [`flock-0.2.10-1.x86_64.rpm`](https://github.com/stoatworks-labs/flock/releases/download/v0.2.10/flock-0.2.10-1.x86_64.rpm) | 4.4 MB |
+| ARM64 · .rpm package (Fedora/RHEL) | [`flock-0.2.10-1.aarch64.rpm`](https://github.com/stoatworks-labs/flock/releases/download/v0.2.10/flock-0.2.10-1.aarch64.rpm) | 4.5 MB |
+| x64 · AppImage | [`flock_0.2.10_amd64.AppImage`](https://github.com/stoatworks-labs/flock/releases/download/v0.2.10/flock_0.2.10_amd64.AppImage) | 87 MB |
 | x64 · .tar.gz archive | [`flock-linux-x86_64.tar.gz`](https://github.com/stoatworks-labs/flock/releases/latest/download/flock-linux-x86_64.tar.gz) | 4.2 MB |
 | ARM64 · .tar.gz archive | [`flock-linux-aarch64.tar.gz`](https://github.com/stoatworks-labs/flock/releases/latest/download/flock-linux-aarch64.tar.gz) | 4.2 MB |
 
