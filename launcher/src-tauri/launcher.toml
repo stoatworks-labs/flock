@@ -21,6 +21,11 @@ template = "bin/server-config.toml"
 set_key = "bind"
 value = "{host}:{port}"
 
+# Checked at launch; macOS asks the first time.
+[[permission]]
+kind = "local-network"
+why = "Without it, flock cannot find or control any BirdDog PLAY."
+
 # Palette mirrored from flock's web UI (dark + emerald accent).
 [app.theme]
 bg = "#14161a"

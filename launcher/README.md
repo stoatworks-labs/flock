@@ -13,6 +13,10 @@ Download the `.dmg` from
 > **Signed and notarised.** The macOS app is Developer ID-signed and notarised,
 > so it opens on a double-click; see [docs/UNSIGNED.md](../docs/UNSIGNED.md).
 
+On macOS the app asks for **Local Network** access the first time it opens. Say yes: without it,
+flock can't find or control any BirdDog PLAY. If it's off, the app says so when it starts, and
+you can turn it on in System Settings > Privacy & Security > Local Network.
+
 ## What it does
 
 - **Network interface** — every bindable IPv4 interface, plus "All interfaces (0.0.0.0)".
@@ -46,7 +50,7 @@ npm run tauri build           # -> src-tauri/target/release/bundle/{macos,dmg}/
 The panel/tray shell is a copy of the reusable
 [av-launcher](https://github.com/stoatworks-labs/av-launcher) (`src/`,
 `src-tauri/src/`, `src-tauri/crates/`, `Cargo.lock`), taken file for file at
-av-launcher `804555c`; only `src-tauri/launcher.toml` (config + theme),
+av-launcher `86f7c69`; only `src-tauri/launcher.toml` (config + theme),
 `tauri.conf.json`, `Info.plist`, the icon and the bundled binary are
 app-specific. Refresh the shell by copying those files from a newer
 av-launcher checkout, not by editing them here.

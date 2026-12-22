@@ -94,7 +94,7 @@ the public internet.
 
 | Symptom | Cause |
 |---|---|
-| **Scan finds nothing** | flock and the devices must be on the same subnet. Discovery is a subnet probe, so it will not cross a router. Check for a firewall, and for client isolation on wireless. |
+| **Scan finds nothing** | flock and the devices must be on the same subnet. Discovery is a subnet probe, so it will not cross a router. Check for a firewall, and for client isolation on wireless. On macOS, check the app is on in System Settings > Privacy & Security > Local Network. It asks the first time it opens, and says so at every start if it's off. |
 | **A device shows unreachable after working** | Its IP probably changed. Check the Network tab, or re-scan. |
 | **A settings write is rejected** | Usually a wrong or changed BirdUI password. Re-enter it on the device. |
 | **I can't see the password I entered** | By design — redacted in every response and encrypted on disk. |
