@@ -12,7 +12,7 @@
 window.STOATWORKS_ABOUT = Object.assign({
   "name": "Flock",
   "slug": "flock",
-  "version": "v0.2.9",
+  "version": "v0.2.10",
   "hook": "Every BirdDog Play decoder from one page",
   "licence": "MIT",
   "guide": "https://stoatworks-labs.com/software/flock/guide/",
